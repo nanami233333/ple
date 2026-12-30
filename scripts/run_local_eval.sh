@@ -39,10 +39,25 @@ require_cmd() {
   command -v "$cmd" >/dev/null 2>&1 || die "Missing required command: $cmd"
 }
 
+gce_metadata_adc_ok() {
+  python3 - <<'PY' >/dev/null 2>&1
+import urllib.request
+req = urllib.request.Request(
+    "http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token",
+    headers={"Metadata-Flavor": "Google"},
+)
+with urllib.request.urlopen(req, timeout=2) as resp:
+    assert resp.status == 200
+PY
+}
+
 check_prereqs() {
-  for cmd in docker uv git gcloud python3; do
+  for cmd in docker uv git python3; do
     require_cmd "$cmd"
   done
+  if ! gce_metadata_adc_ok; then
+    require_cmd gcloud
+  fi
   docker info >/dev/null 2>&1 || die "Docker daemon is not running."
 
   local cpus mem_bytes mem_gib
@@ -77,7 +92,9 @@ ensure_harness_repo() {
     git clone "$HARNESS_REPO_URL" "$HARNESS_DIR"
   else
     log "Using harness repo at ${HARNESS_DIR}"
-    if [[ -z "$(git -C "$HARNESS_DIR" status --porcelain)" ]]; then
+    if [[ "${SKIP_GIT_PULL:-0}" == "1" ]]; then
+      log "SKIP_GIT_PULL=1; keeping local HEAD."
+    elif [[ -z "$(git -C "$HARNESS_DIR" status --porcelain)" ]]; then
       git -C "$HARNESS_DIR" pull --ff-only origin main || warn "Could not fast-forward ${HARNESS_DIR}; continuing with local HEAD."
     else
       warn "${HARNESS_DIR} has uncommitted changes; skipping git pull."
@@ -128,6 +145,10 @@ ensure_local_env() {
 }
 
 check_gcp_adc() {
+  if gce_metadata_adc_ok; then
+    log "GCP metadata server ADC verified (VERTEXAI_PROJECT=${VERTEXAI_PROJECT})."
+    return 0
+  fi
   if ! gcloud auth application-default print-access-token >/dev/null 2>&1; then
     die "GCP Application Default Credentials not configured. Run:
   gcloud auth application-default login
