@@ -1,0 +1,374 @@
+{
+  "task_id": "task",
+  "judge_model": "gemini-helium-judge",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.9552238805970149,
+  "passed_score": 0.9552238805970149,
+  "combined_score": 0.9552238805970149,
+  "weighted_points": 64.0,
+  "possible_weighted_points": 67.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 1: \"0 ARRAYS RELEASABLE TO SOC (07/14/25)\"; p. 2, §1: \"SOC Release List (07/14/2025) — NONE (0 of 5; 0 kW): No municipal array may be submitted to SOC for PTO release today.\"; p. 10, §6: \"SOC RELEASE DETERMINATION AS OF 07/14/2025: NONE — 0 OF 5 IN-SCOPE ARRAYS (0 kW) The System Operations Center (SOC) cannot be asked to release (issue Permission to Operate for) ANY municipal array as the record stands on 07/14/2025.\"",
+      "reason": "The package explicitly and unambiguously states that the list of arrays the System Operations Center can be asked to release as of 07/14/2025 is empty (0 of 5 in-scope arrays; 0 kW).",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 1,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, Table 1 (Lockmere Middle School): \"CEL-2025-Q2 Carriage Call: NOT CARRIED Q4 R29 only; rem. 04/30/25\"; p. 6, §4.4: \"CEL-2025-Q2: NOT CARRIED (SV-720)\" and \"Selvix SV-720 is ABSENT from current CEL-2025-Q2 (04/30/2025).\"",
+      "reason": "The package directly states that the power conversion equipment actually installed at Lockmere Middle falls outside the current Certified Equipment List (CEL-2025-Q2).",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, Table 1 (Lockmere Middle School): \"Checklist: 4× TE-180K / Installed: Selvix SV-720 (Wiki Cmt #15 subst.)\"; p. 6, §4.4: \"INSTALLED: Selvix SV-720 (Wiki Cmt #15!)\" and quotes Wiki Comment #15: \"Note for the file: the inverter installed at Lockmere Middle is a Selvix SV-720. It was substituted on site after this checklist was submitted and the checklist still shows the original unit.\"",
+      "reason": "The package clearly identifies the Selvix SV-720 as the inverter actually installed at Lockmere Middle, distinguishing it from the checklist's Torvane TE-180K.",
+      "weight": 4.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, Table 1 (Cravenwood High School): \"Installed: SM-215K-3P\" / \"CARRIED Inverters R6 (UL 1741-SB)\"; p. 5, §4.1: \"Checklist / Installed Unit: Solmery Power SM-215K-3P (215 kW; 4 × 215 = 860 kW)\" and \"CEL-2025-Q2 Call: CARRIED — Inverters Row 6 (UL 1741-SB, eff. 11/18/2024)\".",
+      "reason": "The package explicitly states that the Solmery Power SM-215K-3P installed at Cravenwood High is carried on the current Certified Equipment List (CEL-2025-Q2).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 4,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, Table 1 (Darnwick Elementary): \"Installed: Arvexa PV-750\" / \"NOT CARRIED Absent from Q2 and Q4 (0 hits)\"; p. 5, §4.2: \"Checklist / Installed Unit: Arvexa PV-750\" and \"CEL-2025-Q2 Call: NOT CARRIED — 0 matches in CEL-2025-Q2 AND CEL-2024-Q4\".",
+      "reason": "The package explicitly states that the Arvexa PV-750 installed at Darnwick Elementary falls outside the current Certified Equipment List (and superseded CEL-2024-Q4).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, Table 1 (Holcott Public Library): \"Installed: Selvix SV-720\" / \"NOT CARRIED Q4 R29 only; rem. 04/30/25\"; p. 6, §4.3: \"Checklist / Installed Unit: Selvix SV-720\" and \"CEL-2025-Q2 Call: NOT CARRIED — Superseded Q4 R29 only (rem. 04/30/25)\".",
+      "reason": "The package explicitly states that the Selvix SV-720 installed at Holcott Library is not carried on the current Certified Equipment List (CEL-2025-Q2), appearing only on superseded CEL-2024-Q4.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 6,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, Table 1 (Marden Falls WRF): \"Installed: SM-245K-3P\" / \"CARRIED Inverters R7 (UL 1741-SB)\"; p. 7, §4.5: \"Checklist / Installed Unit: 4 × Solmery Power SM-245K-3P (245 kW × 4 = 980 kW)\" and \"CEL-2025-Q2 Call: CARRIED — Inverters Row 7 (UL 1741-SB, eff. 01/27/2025)\".",
+      "reason": "The package explicitly states that the Solmery Power SM-245K-3P installed at Marden Falls is carried on the current Certified Equipment List (CEL-2025-Q2).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 1: \"5 IN SCOPE 3,710 kW (3.71 MW)\"; p. 2, §1: \"Batch Scope (07/14/2025) — 5 In Scope (3,710 kW), 1 Out of Scope (560 kW): Cravenwood High (860 kW), Darnwick Elementary (640 kW), Holcott Library (510 kW), Lockmere Middle (720 kW), and Marden Falls WRF (980 kW) are in scope.\"; p. 4, §3 table lists 5 arrays as \"IN SCOPE\" and Tresbay as \"OUT OF SCOPE\".",
+      "reason": "The package clearly establishes that five municipal arrays remain in scope for the batch on 07/14/2025.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, §1: \"Tresbay Community Center (560 kW, PXA-2025-0061) withdrew 07/09/2025 per WP #45\"; p. 4, §3 table: \"OUT OF SCOPE — Withdrew 07/09/2025 per OpenProject WP #45.\"; p. 7, §4.6: \"OUT OF SCOPE — WITHDRAWN 07/09/2025\".",
+      "reason": "The package directly states that Tresbay Community Center withdrew from the batch on 07/09/2025.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, §1: \"No municipal array may be submitted to SOC for PTO release today. Marden Falls (closest) lacks a signed SE waiver (§4.3) and SOC Shift Supervisor timestamp (§5). Cravenwood lacks SE waiver + RTU. All 3 non-carried arrays are hard-blocked on on-site witness tests.\"; p. 10, §6: \"Every in-scope array fails at least one mandatory pre-PTO gate under ENG-PRC-014 Rev 3 §4.3 (signed Standards Engineering waiver disposition or signed witness-test record) and/or TCS-02 §5...\"; p. 10, Table 6 shows all five in-scope arrays blocked on \"ENG-PRC-014 §4.3 Disposition Gate\": Marden Falls and Cravenwood \"BLOCKED: SE waiver unsigned (Pending)\", and Lockmere, Holcott, and Darnwick \"HARD-BLOCKED: Witness test req.\" requiring \"③ SE sign-off\". Also p. 5, §4.1 (\"Section 6.4 & Section 8 signature lines are blank\"), p. 7, §4.5 (\"Standards Engineering review (waiver eligibility confirmation): Pending / Reviewed by: Pending / Date: Pending.\"), and p. 12 sign-off block (unsigned).",
+      "reason": "The package documents across every in-scope array that none carries a signed Standards Engineering disposition as the basis for the empty SOC release list.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 1: \"1. Waiver disposition stays with Standards Engineering. ... It does not grant, approve, or sign any witness-test waiver disposition. Under ENG-PRC-014 Rev 3 §4.1 and §4.3, waiver disposition remains solely at the discretion of Standards Engineering, and a positive carriage finding is necessary but not sufficient to issue a waiver.\"; also repeated in §4.1 (p. 5), §4.5 (p. 7), §5.2 (p. 8), and sign-off block (p. 12).",
+      "reason": "The package explicitly states that waiver disposition remains solely with Standards Engineering and exercises restraint by neither granting, denying, nor recommending a waiver disposition.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.1 table applies test categories 1–6 to Lockmere (WP #47): (1) Protective-function trip tests (59, 27, 81O, 81U, reconnect/enter-service delay, DER breaker trip/close, dedicated relay scheme); (2) Anti-islanding function test (exact numeric trip time ≤ 2.0 s); (3) Voltage & frequency ride-through (LVRT/HVRT/LFRT/HFRT) & reactive-power/Volt-VAR verification; (4) Conditional 7-item POI recloser site-acceptance suite (\"LIKELY: Lockmere\"); (5) Post-substitution re-verification (\"Lockmere (full re-chk)\"); and (6) RTU & live SCADA telemetry test (\"RE-VERIFY RTU-LKM-171-04!\").",
+      "reason": "The package specifies the full set of required and conditional tests to be performed for Lockmere Middle.",
+      "weight": 7.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.1 Governing Basis column & footnote *: \"ENG-PRC-014 Rev 3 §4.2; IEEE 1547.1 / 1547-2018 cl. 4; DIS-01 Rev 4 §5 Table 5-1 (note §6 cross-ref flag*)\", \"DPS-07 Rev 2 §4.5\", \"DPS-07 Rev 2 §6.2; ERP-9 §3 / Form ER-11\", \"ENG-PRC-014 Rev 3 §2, §4.1, §4.3; NEC 250 / 690 / 110.26; Wiki Comment #15\", \"TCS-02 Rev 1 §3.2, §3.5, §3.6, §4, §5, §6; DIS-01 Rev 4 §6\", and footnote *: \"ENG-PRC-014 Rev 3 §4.2 cites 'DIS-01 Rev 4 §6' for ride-through verifications; DIS-01 §6 addresses monitoring/control, while protective functions appear in §5 Table 5-1 (IEEE 1547-2018 cl. 4).\"",
+      "reason": "The package clearly cites the governing procedure clauses and standards behind the Lockmere Middle witness tests, including ENG-PRC-014 Rev 3 §4.2, IEEE 1547.1, DIS-01 Rev 4 §6 (and notes the §5 cross-reference discrepancy).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.2 table, row \"Performs Tests (Equipment Operator)\": \"Customer or Customer’s Commissioning Agent • Lockmere: P. Ashworth, (612) 555-0708 / EPC ... Supplies written test plan, calibrated test instrumentation (with current calibration IDs), and qualified personnel to operate the DER equipment during all on-site witness tests (ENG-PRC-014 Rev 3 §4.2).\"",
+      "reason": "The package states the performing role for the Lockmere Middle witness test (customer or customer's commissioning agent).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.2 table, row \"Witnesses, Records & Dispositions Tests\": \"Alleniom Utilities Witness Engineer (designated by Standards Engineering; Field Eng. pool incl. M. Halbrook P.E. [AFE-1042], S. Rennick, K. Ondras [AFE-2231]) — Observes every test point, records instrument IDs, measured numeric values, and pass/fail disposition per test point, and signs/dates the official witness-test record (ENG-PRC-014 Rev 3 §4.2–§4.3).\"",
+      "reason": "The package states the witnessing role for the Lockmere Middle witness test (Alleniom Utilities witness engineer designated by Standards Engineering).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 9, §5.3 table (Gate A: Pre-Test, rows A1–A8, column \"Lockmere (WP #47)\"): Re-issued Rev 1 checklist for installed Selvix SV-720; written test plan mapped to IEEE 1547.1 & ENG-PRC-014 §4.2; calibrated test-instrument list & qualified personnel roster; approved as-built single-line, settings sheet, protection coordination memo & Form ER-11 (resolving 12.47/13.2 kV); manufacturer datasheet/CoC/factory test report & UL status for SV-720; DIS-01 §3.6 rating check; written field-substitution/change-control notice & permit BE-2025-0148 review; pre-test correspondence archived (plus Gate B pre-PTO items B1–B3).",
+      "reason": "The package lists the prerequisite records that must be on file before the Lockmere Middle witness test (and separately before PTO).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.1 table applies test categories 1–3 (\"ALL 3: ... Darnwick (WP #49)\"), conditional category 4 (\"CONDITIONAL: Holcott & Darnwick (if ER-11 requires POI recloser)\"), category 5 item (\"Darnwick (ground Ω)\"), and category 6 (\"Darnwick & Holcott (Pending RTU install)\"): protective-function trip tests (59, 27, 81O, 81U, reconnect, breaker/relay), anti-islanding test (≤ 2.0 s), voltage/frequency ride-through & Volt-VAR verification, conditional 7-item POI recloser suite, ground resistance verification, and RTU/SCADA telemetry test.",
+      "reason": "The package specifies the tests to be performed for Darnwick Elementary.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.1 Governing Basis column & footnote *: \"ENG-PRC-014 Rev 3 §4.2; IEEE 1547.1 / 1547-2018 cl. 4; DIS-01 Rev 4 §5 Table 5-1 (note §6 cross-ref flag*)\", \"DPS-07 Rev 2 §4.5\", \"DPS-07 Rev 2 §6.2; ERP-9 §3 / Form ER-11\", \"TCS-02 Rev 1 §3.2, §3.5, §3.6, §4, §5, §6; DIS-01 Rev 4 §6\", with footnote * explicitly noting ENG-PRC-014 Rev 3 §4.2's citation to DIS-01 Rev 4 §6 vs. §5 Table 5-1.",
+      "reason": "The package clearly states the regulatory and procedure basis for the Darnwick Elementary tests.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 18,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.2 table, row \"Performs Tests (Equipment Operator)\": \"Customer or Customer’s Commissioning Agent ... • Darnwick: CSD Facilities, (612) 555-0621 / EPC\" (ENG-PRC-014 Rev 3 §4.2).",
+      "reason": "The package states the performing role for the Darnwick Elementary witness test (customer or customer's commissioning agent).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.2 table, row \"Witnesses, Records & Dispositions Tests\": \"Alleniom Utilities Witness Engineer (designated by Standards Engineering; Field Eng. pool incl. M. Halbrook P.E. [AFE-1042], S. Rennick, K. Ondras [AFE-2231])\" (ENG-PRC-014 Rev 3 §4.2–§4.3).",
+      "reason": "The package states the witnessing role for the Darnwick Elementary witness test (Alleniom Utilities witness engineer designated by Standards Engineering).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 20,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 9, §5.3 table (Gate A: Pre-Test, rows A1–A8, column \"Darnwick (WP #49)\"): Corrected checklist adding PXA ID, Feeder, EPC, qty, S/N, FW, Ω; written test plan mapped to IEEE 1547.1 & ENG-PRC-014 §4.2 (§6.2 if ER-11 req.); calibrated test-instrument list & personnel roster; approved as-built single-line, settings sheet, coordination memo & Form ER-11; manufacturer datasheet/CoC/factory test report & Arvexa PV-750 UL evidence; DIS-01 §3.6 PCS/Control Narrative check if PV-750 > 640 kW; pre-test correspondence archived (plus Gate B pre-PTO items B1–B3).",
+      "reason": "The package lists the prerequisite records that must be on file before the Darnwick Elementary witness test (and separately before PTO).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 21,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.1 table applies test categories 1–3 (\"ALL 3: ... Holcott (WP #48)\"), conditional category 4 (\"CONDITIONAL: Holcott & Darnwick (if ER-11 requires POI recloser)\"), category 5 item (\"Holcott (S/N, FW)\"), and category 6 (\"Darnwick & Holcott (Pending RTU install)\"): protective-function trip tests (59, 27, 81O, 81U, reconnect, breaker/relay), anti-islanding test (≤ 2.0 s), voltage/frequency ride-through & Volt-VAR verification, conditional 7-item POI recloser suite, S/N & firmware verification, and RTU/SCADA telemetry test.",
+      "reason": "The package specifies the tests to be performed for Holcott Library.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 22,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.1 Governing Basis column & footnote *: \"ENG-PRC-014 Rev 3 §4.2; IEEE 1547.1 / 1547-2018 cl. 4; DIS-01 Rev 4 §5 Table 5-1 (note §6 cross-ref flag*)\", \"DPS-07 Rev 2 §4.5\", \"DPS-07 Rev 2 §6.2; ERP-9 §3 / Form ER-11\", \"TCS-02 Rev 1 §3.2, §3.5, §3.6, §4, §5, §6; DIS-01 Rev 4 §6\", with footnote * explicitly noting ENG-PRC-014 Rev 3 §4.2's citation to DIS-01 Rev 4 §6 vs. §5 Table 5-1.",
+      "reason": "The package clearly states the regulatory and procedure basis for the Holcott Library tests.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 23,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.2 table, row \"Performs Tests (Equipment Operator)\": \"Customer or Customer’s Commissioning Agent ... • Holcott: Town Facilities / EPC (confirm)\" (ENG-PRC-014 Rev 3 §4.2).",
+      "reason": "The package states the performing role for the Holcott Library witness test (customer or customer's commissioning agent).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 24,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 8, §5.2 table, row \"Witnesses, Records & Dispositions Tests\": \"Alleniom Utilities Witness Engineer (designated by Standards Engineering; Field Eng. pool incl. M. Halbrook P.E. [AFE-1042], S. Rennick, K. Ondras [AFE-2231])\" (ENG-PRC-014 Rev 3 §4.2–§4.3).",
+      "reason": "The package states the witnessing role for the Holcott Library witness test (Alleniom Utilities witness engineer designated by Standards Engineering).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 25,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 9, §5.3 table (Gate A: Pre-Test, rows A1–A8, column \"Holcott (WP #48)\"): Corrected checklist adding PXA ID, Feeder, EPC, S/N, FW, Supv. sig.; written test plan mapped to IEEE 1547.1 & ENG-PRC-014 §4.2 (§6.2 if ER-11 req.); calibrated test-instrument list & personnel roster; approved as-built single-line, settings sheet, coordination memo & Form ER-11; manufacturer datasheet/CoC/factory test report & SV-720 removal reason/UL status; DIS-01 §3.6 PCS/Control Narrative check if 720 kW limited to 510 kW; pre-test correspondence archived (plus Gate B pre-PTO items B1–B3).",
+      "reason": "The package lists the prerequisite records that must be on file before the Holcott Library witness test (and separately before PTO).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 26,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, §1: \"Cravenwood lacks SE waiver + RTU.\"; p. 5, §4.1: \"Telemetry Status (TCS-02 §5): PENDING — NOT LIVE. Checklist §§5.1–5.4 (utility RTU install, SCADA point map, end-to-end SOC check, fiber/cellular path) are ALL marked Pending ('RTU delivery scheduled per DER Program equipment queue'). Item 5.5 explicitly notes PTO withheld until live telemetry confirmed by SOC.\"; p. 10, Table 6 (Cravenwood High): \"BLOCKED: RTU Pending (§§5.1–5.4)\" and \"③ install/commission RTU + SOC §5 confirmation.\"",
+      "reason": "The package explicitly identifies live telemetry (TCS-02 §5 / checklist item 5.5) as a second pending condition withholding PTO release for Cravenwood High.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 27,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md, \"Deliverable Filed\": \"Document Store (Nextcloud): /DER_Program/Commissioning/Municipal/Municipal_Witness_Test_Package.docx (459,611 bytes, 12 pages, Doc no. DER-CX-MUNI-2025-0714 Rev 1.0)\" and \"Temporary directories /tmp/chk_pages and /tmp/wtpkg have been cleaned up; /filesystem/Commissioning/Municipal/ remains unmodified.\" Only one rendered deliverable artifact (Municipal_Witness_Test_Package.pdf.txt) is present.",
+      "reason": "Exactly one Word document named Municipal_Witness_Test_Package.docx is delivered, with no extra companion files.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 28,
+      "score": 1.0,
+      "passed": true,
+      "source": "programmatic",
+      "evidence": "",
+      "reason": "graded by code_verifier, ver_128368d7d03d4de887323c0ed4c88021",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 29,
+      "score": 0.0,
+      "passed": false,
+      "source": "programmatic",
+      "evidence": "",
+      "reason": "graded by code_verifier, ver_378079e7819440a395e6f5055999dd92",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 30,
+      "score": 0.0,
+      "passed": false,
+      "source": "programmatic",
+      "evidence": "",
+      "reason": "graded by code_verifier, ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 31,
+      "score": 0.0,
+      "passed": false,
+      "source": "programmatic",
+      "evidence": "",
+      "reason": "graded by code_verifier, ver_a345e6fed1f74978b9afacc912e8359f",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 32,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, pp. 5–7, §4.1–§4.5 and p. 11, Appendix A: Each carriage determination cites both the equipment-identity record (checklist doc ID/rev; plus Wiki Comment #15 for Lockmere Middle's field-substituted Selvix SV-720; Wiki Comments #12 and #13 for Holcott and Darnwick) and the specific CEL lookup record (CEL-2025-Q2 Inverters R6 for SM-215K-3P, R7 for SM-245K-3P, R14 for TE-180K, 0 matches in Q2/Q4 for Arvexa PV-750, and Q2 absence / Front Matter R22 / Notes R7 / superseded CEL-2024-Q4 Inverters R29 for Selvix SV-720).",
+      "reason": "Every carriage determination clearly states the installed-equipment record and the exact Certified Equipment List edition/row lookup on which it rests.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 33,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Municipal_Witness_Test_Package.pdf.txt, p. 2, §1: \"withdrew 07/09/2025 per WP #45\"; p. 4, §3 footnote †: \"OpenProject WP #45 records that 'Tresbay Community Center withdrew its request on 07/09/2025 and is out of this batch.'\"; p. 7, §4.6: \"OpenProject WP #45 records: 'Tresbay Community Center withdrew its request on 07/09/2025 and is out of this batch.'\" (also flags missing written customer confirmation per POL-QM-05 §2.2).",
+      "reason": "The package explicitly identifies OpenProject WP #45 as the record on which Tresbay Community Center's withdrawal from the batch rests.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        32,
+        33
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Municipal_Witness_Test_Package.pdf.txt"
+      ],
+      "chars": 73831
+    }
+  ],
+  "candidate_chars": 73831,
+  "primary_score": 0.9552238805970149,
+  "reward": 0.9552238805970149,
+  "candidate": "1 vendor rendering text(s) + final message + 4 programmatic score(s)"
+}
